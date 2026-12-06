@@ -32,4 +32,4 @@ Dogs é uma rede social com o objetivo de criar um espaço onde os amantes de ca
 ## 👤 Autor
 | <img src="https://avatars.githubusercontent.com/u/151575079?s=400&u=96fac0907f9100c143dc9f46242cacdf17af240f&v=4" alt="Lucas Torres" width="150" height="150"> |
 | --------------------------------------------------------------------------------------------------------------- |
-| [Lucas Torres](https://github.com/lucaastorres7)                                                                |
+| [Lucas Torres](https://github.com/lucaastorres7)                                                                 |
